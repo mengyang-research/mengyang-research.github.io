@@ -721,6 +721,18 @@ footer {
   border-top: 1px solid var(--border);
 }
 
+.visit-stats {
+  margin-top: 0.5rem;
+  color: var(--text3);
+  font-size: 0.78rem;
+}
+.visit-stats svg {
+  width: 0.85em;
+  height: 0.85em;
+  vertical-align: -0.08em;
+  margin: 0 0.15em;
+}
+
 /* ── i18n ── */
 [data-en], [data-zh] { display: inline; }
 body.en [data-zh] { display: none !important; }
@@ -1396,6 +1408,14 @@ body.zh .block-en { display: none !important; }
 <footer>
   <span data-en>© 2025 Mengyang Li · Tianjin Normal University · Built with ❤️ and curiosity</span>
   <span data-zh>© 2025 李蒙阳 · 天津师范大学 · 用热爱与好奇心构建</span>
+  <div class="visit-stats">
+    <span id="busuanzi_container_site_pv" style="display:none">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> <span id="busuanzi_value_site_pv"></span>
+    </span>
+    <span id="busuanzi_container_site_uv" style="display:none">
+      &nbsp;·&nbsp;<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> <span id="busuanzi_value_site_uv"></span>
+    </span>
+  </div>
 </footer>
 
 <script>
@@ -1506,5 +1526,6 @@ document.querySelectorAll('.pub-item, .interest-card, .timeline-item, .patent-it
   observer.observe(el);
 });
 </script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </body>
 </html>
